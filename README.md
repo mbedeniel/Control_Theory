@@ -1,5 +1,3 @@
-Voici une proposition de fichier `README.md` structurée et professionnelle pour votre projet GitHub, basée sur les documents fournis.
-
 ---
 
 # Commande Articulaire d'un Robot Manipulateur RP
